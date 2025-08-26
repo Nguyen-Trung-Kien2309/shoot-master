@@ -1,0 +1,52 @@
+# =============== #
+# Unity generated #
+# =============== #
+UnityGenerated/
+Temp/
+Library/
+
+# ===================================== #
+# Visual Studio / MonoDevelop generated #
+# ===================================== #
+ExportedObj/
+obj/
+.vs/
+*.svd
+*.userprefs
+*.csproj
+*.pidb
+*.suo
+*.sln
+*.user
+*.unityproj
+*.booproj
+.vscode
+*.sln.DotSettings
+
+# ============ #
+# OS generated #
+# ============ #
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+/.idea/
+remote_config_data
+
+Assets/Best HTTP (Pro)/Unity 5.x and up - WebGL.csproj.meta
+Assets/Best HTTP (Pro)/Unity 5.x and up - UWP.csproj.meta
+Assets/Best HTTP (Pro)/Unity 5.x and up - General.csproj.meta
+Assets/Best HTTP (Pro)/Unity 5.x and up - Editor.csproj.meta
+Assets/Best HTTP (Pro)/Unity 2017.2 and up - UWP.csproj.meta
+Assets/Best HTTP (Pro)/Unity 2017.2 and up - Editor.csproj.meta
+Assets/StreamingAssets/build_info
+Assets/StreamingAssets/build_info.meta
+Assets/Plugins/Editor/JetBrains/
+Assets/Plugins/Editor/JetBrains.meta
+Assets/_Assets/_AAA TEST/
+Assets/_Assets/_AAA TEST.meta
+Logs/
+UserSettings/
